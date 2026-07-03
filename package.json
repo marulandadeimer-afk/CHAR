@@ -1,0 +1,16 @@
+{
+  "name": "chat-websocket",
+  "version": "1.0.0",
+  "description": "Chat en tiempo real con WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.2",
+    "ws": "^8.21.0"
+  }
+}
